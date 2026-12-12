@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.42](https://github.com/mcp-hangar/mcp-hangar-operator/compare/v0.17.41...v0.17.42) (2026-12-07)
+
+### Security
+
+- **deps:** bump `go.opentelemetry.io/otel/sdk` and `go.opentelemetry.io/otel/trace` from v1.45.0 to v1.47.0 to resolve GO-2026-6974 (AttributeValueLengthLimit bypass via U+FFFD runes). ([#429](https://github.com/mcp-hangar/mcp-hangar-operator/pull/429))
+
 ## [0.17.41](https://github.com/mcp-hangar/mcp-hangar-operator/compare/v0.17.40...v0.17.41) (2026-11-21)
 
 ### Security
