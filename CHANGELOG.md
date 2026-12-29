@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.43](https://github.com/mcp-hangar/mcp-hangar-operator/compare/v0.17.42...v0.17.43) (2026-12-29)
+
+### Security
+
+- **deps:** the operator image is built with Go 1.27.5 and `golang.org/x/net` 0.64.0, which fix CVE-2026-97044, CVE-2026-97048, CVE-2026-97049, CVE-2026-97050 and CVE-2026-97053 (all HIGH). The v0.17.42 image, built with Go 1.27.4 and `golang.org/x/net` 0.62.0, carries them. ([#441](https://github.com/mcp-hangar/mcp-hangar-operator/pull/441))
+
 ## [0.17.42](https://github.com/mcp-hangar/mcp-hangar-operator/compare/v0.17.41...v0.17.42) (2026-12-07)
 
 ### Security
