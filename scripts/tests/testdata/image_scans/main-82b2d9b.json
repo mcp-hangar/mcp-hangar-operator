@@ -1,0 +1,24 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "/t/op-main-amd64.tar",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "ImageConfig": {
+      "config": {
+        "Labels": {}
+      }
+    }
+  },
+  "Results": [
+    {
+      "Target": "/t/op-main-amd64.tar (debian 13.8)",
+      "Class": "os-pkgs",
+      "Type": "debian"
+    },
+    {
+      "Target": "manager",
+      "Class": "lang-pkgs",
+      "Type": "gobinary"
+    }
+  ]
+}
