@@ -158,13 +158,13 @@ def _open_pr(tmp_path: Path, *, fail_on: str = "") -> tuple[subprocess.Completed
     stub.write_text(
         "#!/usr/bin/env bash\n"
         f'echo "$*" >> {calls}\n'
-        f'case "$*" in *--input*) cat > {tmp_path}/"$(basename "$2")".json ;; esac\n'
-        f'if [ -n "{fail_on}" ] && [[ "$2" == */{fail_on} ]]; then exit 1; fi\n'
-        'case "$2" in\n'
+        f'case "$*" in *--input*) cat > {tmp_path}/"$(basename "$4")".json ;; esac\n'
+        f'if [ -n "{fail_on}" ] && [[ "$4" == */{fail_on} ]]; then exit 1; fi\n'
+        'case "$2 $3 $4" in\n'
         "  */git/commits/*) echo base-tree ;;\n"
-        "  */git/trees) echo new-tree ;;\n"
-        "  */git/commits) echo new-commit ;;\n"
-        f"  */pulls) echo {_PR_URL} ;;\n"
+        "  *POST*/git/trees) echo new-tree ;;\n"
+        "  *POST*/git/commits) echo new-commit ;;\n"
+        f"  *POST*/pulls) echo {_PR_URL} ;;\n"
         "esac\n"
     )
     stub.chmod(0o755)
