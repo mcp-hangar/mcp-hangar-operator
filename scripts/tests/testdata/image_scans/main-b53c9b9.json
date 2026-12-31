@@ -1,0 +1,66 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "/t/partial.tar",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "ImageConfig": {
+      "config": {
+        "Labels": {}
+      }
+    }
+  },
+  "Results": [
+    {
+      "Target": "/t/partial.tar (debian 13.8)",
+      "Class": "os-pkgs",
+      "Type": "debian"
+    },
+    {
+      "Target": "manager",
+      "Class": "lang-pkgs",
+      "Type": "gobinary",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-97044",
+          "PkgName": "stdlib",
+          "InstalledVersion": "v1.27.4",
+          "FixedVersion": "1.26.12, 1.27.5",
+          "Status": "fixed",
+          "Severity": "HIGH"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97048",
+          "PkgName": "stdlib",
+          "InstalledVersion": "v1.27.4",
+          "FixedVersion": "1.26.12, 1.27.5",
+          "Status": "fixed",
+          "Severity": "HIGH"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97049",
+          "PkgName": "stdlib",
+          "InstalledVersion": "v1.27.4",
+          "FixedVersion": "1.26.12, 1.27.5",
+          "Status": "fixed",
+          "Severity": "HIGH"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97050",
+          "PkgName": "stdlib",
+          "InstalledVersion": "v1.27.4",
+          "FixedVersion": "1.27.5",
+          "Status": "fixed",
+          "Severity": "HIGH"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97053",
+          "PkgName": "stdlib",
+          "InstalledVersion": "v1.27.4",
+          "FixedVersion": "1.26.12, 1.27.5",
+          "Status": "fixed",
+          "Severity": "HIGH"
+        }
+      ]
+    }
+  ]
+}
